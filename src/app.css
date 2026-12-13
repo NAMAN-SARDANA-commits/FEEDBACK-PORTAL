@@ -1,0 +1,58 @@
+/* React loading screen */
+.react-loader-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  background: #121212;
+  color: #f8fafc;
+  font-family: Poppins, sans-serif;
+}
+.react-loader-glow {
+  position: fixed;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: .25;
+  pointer-events: none;
+}
+.react-loader-glow-one { top: -150px; left: -100px; background: #f97316; }
+.react-loader-glow-two { right: -130px; bottom: -150px; background: #64748b; }
+.react-loader-card {
+  width: min(440px, 90vw);
+  padding: 42px 34px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 22px;
+  background: rgba(31,41,55,.48);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 25px 60px rgba(0,0,0,.3);
+  animation: reactCardIn .7s ease both;
+}
+.react-loader-icon {
+  width: 64px; height: 64px; margin: 0 auto 18px;
+  display: grid; place-items: center; border-radius: 18px;
+  background: linear-gradient(135deg,#f97316,#334155); font-size: 28px;
+}
+.react-loader-card h1 { font-size: 1.45rem; margin-bottom: 8px; }
+.react-loader-card p, .react-loader-card small { color: #94a3b8; }
+.react-loader-track { height: 8px; margin: 26px 0 14px; border-radius: 20px; background: rgba(255,255,255,.1); overflow: hidden; }
+.react-loader-track span { display: block; height: 100%; width: 100%; transform-origin: left; background: linear-gradient(90deg,#f97316,#fdba74); animation: reactLoad 1.2s ease forwards; }
+@keyframes reactLoad { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes reactCardIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.react-loader-image-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0 4px;
+}
+.react-loader-image-row img {
+  width: 54px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 2px solid rgba(255,255,255,.2);
+  box-shadow: 0 6px 18px rgba(0,0,0,.22);
+}
